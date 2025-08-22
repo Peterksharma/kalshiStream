@@ -1,0 +1,4 @@
+{"code":8,"level":"error","message":"WebSocket error message Unknown channel name","timestamp":"2025-08-20 16:23:34"}
+{"code":6,"level":"error","message":"WebSocket error message Already subscribed","timestamp":"2025-08-20 16:23:34"}
+{"code":8,"level":"error","message":"WebSocket error message Unknown channel name","timestamp":"2025-08-20 16:27:25"}
+{"code":6,"level":"error","message":"WebSocket error message Already subscribed","timestamp":"2025-08-20 16:27:25"}
